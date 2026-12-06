@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-05T20:14:34.099Z",
+  "generatedAt": "2026-12-06T06:59:34.388Z",
   "complete": true,
   "regionOrder": [
     "RU",
@@ -33,7 +33,7 @@
       "stale": false,
       "error": null,
       "fallbackSource": null,
-      "dataGeneratedAt": "2026-12-05T20:14:42.107Z",
+      "dataGeneratedAt": "2026-12-06T06:59:42.889Z",
       "poolCount": 14,
       "tunnelCount": 55,
       "uniqueIpCount": 55
@@ -46,7 +46,7 @@
       "stale": false,
       "error": null,
       "fallbackSource": null,
-      "dataGeneratedAt": "2026-12-05T20:14:34.558Z",
+      "dataGeneratedAt": "2026-12-06T06:59:34.624Z",
       "poolCount": 6,
       "tunnelCount": 11,
       "uniqueIpCount": 11
@@ -59,7 +59,7 @@
       "stale": false,
       "error": null,
       "fallbackSource": null,
-      "dataGeneratedAt": "2026-12-05T20:14:34.369Z",
+      "dataGeneratedAt": "2026-12-06T06:59:34.603Z",
       "poolCount": 12,
       "tunnelCount": 14,
       "uniqueIpCount": 14
@@ -72,7 +72,7 @@
       "stale": false,
       "error": null,
       "fallbackSource": null,
-      "dataGeneratedAt": "2026-12-05T20:14:34.510Z",
+      "dataGeneratedAt": "2026-12-06T06:59:34.841Z",
       "poolCount": 2,
       "tunnelCount": 2,
       "uniqueIpCount": 2
@@ -85,7 +85,7 @@
       "stale": false,
       "error": null,
       "fallbackSource": null,
-      "dataGeneratedAt": "2026-12-05T20:14:34.537Z",
+      "dataGeneratedAt": "2026-12-06T06:59:34.861Z",
       "poolCount": 2,
       "tunnelCount": 7,
       "uniqueIpCount": 7

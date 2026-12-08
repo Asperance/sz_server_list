@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-08T01:44:25.230Z",
+  "generatedAt": "2026-12-08T23:25:25.813Z",
   "complete": true,
   "regionOrder": [
     "RU",
@@ -15,10 +15,10 @@
     "regionFresh": 5,
     "regionStale": 0,
     "regionUnavailable": 0,
-    "poolCount": 36,
-    "tunnelCount": 89,
-    "uniqueIpCount": 89,
-    "networkInfoCount": 89,
+    "poolCount": 35,
+    "tunnelCount": 88,
+    "uniqueIpCount": 88,
+    "networkInfoCount": 88,
     "historicalArchiveCount": 99,
     "oldServerCount": 35,
     "historicalServersLiveNow": 64,
@@ -33,7 +33,7 @@
       "stale": false,
       "error": null,
       "fallbackSource": null,
-      "dataGeneratedAt": "2026-12-08T01:44:32.931Z",
+      "dataGeneratedAt": "2026-12-08T23:25:34.511Z",
       "poolCount": 14,
       "tunnelCount": 55,
       "uniqueIpCount": 55
@@ -46,10 +46,10 @@
       "stale": false,
       "error": null,
       "fallbackSource": null,
-      "dataGeneratedAt": "2026-12-08T01:44:25.411Z",
-      "poolCount": 6,
-      "tunnelCount": 11,
-      "uniqueIpCount": 11
+      "dataGeneratedAt": "2026-12-08T23:25:26.383Z",
+      "poolCount": 5,
+      "tunnelCount": 10,
+      "uniqueIpCount": 10
     },
     "NA": {
       "code": "NA",
@@ -59,7 +59,7 @@
       "stale": false,
       "error": null,
       "fallbackSource": null,
-      "dataGeneratedAt": "2026-12-08T01:44:25.410Z",
+      "dataGeneratedAt": "2026-12-08T23:25:26.136Z",
       "poolCount": 12,
       "tunnelCount": 14,
       "uniqueIpCount": 14
@@ -72,7 +72,7 @@
       "stale": false,
       "error": null,
       "fallbackSource": null,
-      "dataGeneratedAt": "2026-12-08T01:44:26.209Z",
+      "dataGeneratedAt": "2026-12-08T23:25:26.174Z",
       "poolCount": 2,
       "tunnelCount": 2,
       "uniqueIpCount": 2
@@ -85,7 +85,7 @@
       "stale": false,
       "error": null,
       "fallbackSource": null,
-      "dataGeneratedAt": "2026-12-08T01:44:25.649Z",
+      "dataGeneratedAt": "2026-12-08T23:25:26.525Z",
       "poolCount": 2,
       "tunnelCount": 7,
       "uniqueIpCount": 7
@@ -1066,21 +1066,6 @@
       "administrativeRegion": "София",
       "country": "Болгария",
       "countryCode": "BG"
-    },
-    {
-      "region": "EU",
-      "regionLabel": "Европа",
-      "pool": "WAW",
-      "name": "WAW-ROXY1",
-      "address": "152.233.43.77:29450",
-      "ip": "152.233.43.77",
-      "port": 29450,
-      "asn": "AS60068",
-      "operator": "Datacamp Limited",
-      "city": "Варшава",
-      "administrativeRegion": "Мазовецкое воеводство",
-      "country": "Польша",
-      "countryCode": "PL"
     },
     {
       "region": "NA",

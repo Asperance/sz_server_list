@@ -934,5 +934,14 @@
     "country": "Болгария",
     "countryCode": "BG",
     "updatedAt": "2026-12-08T01:44:32.991Z"
+  },
+  "195.181.170.90": {
+    "asn": "AS60068",
+    "operator": "Datacamp Limited",
+    "city": "Франкфурт-на-Майне",
+    "region": "Гессен",
+    "country": "Германия",
+    "countryCode": "DE",
+    "updatedAt": "2026-12-11T05:41:04.826Z"
   }
 }
